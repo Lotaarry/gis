@@ -1,0 +1,31 @@
+# Raw downloaded assignment files and duplicates
+_4ef8997e358f846c807c8b3c90af0b8f_Valmeyer_IL.gdb_2/
+_4ef8997e358f846c807c8b3c90af0b8f_Valmeyer_IL.gdb_2.zip
+Valmeyer_IL.gdb/
+Moving_Valmeyer_*.pdf
+
+# Working geodatabase binary internals and lock/pyramid files
+output/Valmeyer_Processed.gdb/
+*.lock
+*.ovr
+
+# Loose shapefile sidecars (clean zipped shapefiles are committed instead)
+output/*.shp
+output/*.dbf
+output/*.shx
+output/*.prj
+output/*.cpg
+output/*.sbn
+output/*.sbx
+output/*.shp.xml
+
+# Raster metadata clutter
+output/rasters/*.aux.xml
+output/rasters/*.xml
+output/rasters/*.tfw
+
+# OS/Python
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
